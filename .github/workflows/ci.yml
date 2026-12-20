@@ -67,6 +67,7 @@ jobs:
       contents: write
       pages: write
       id-token: write
+      attestations: write
     uses: hugoh/spoon-tools/.github/workflows/spoon-release.yml@55b2ca22de97f2e4ea07c948eea45852e39dbbc4 # v2.1.9
     with:
       spoon_name: AppLauncher
